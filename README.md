@@ -2,13 +2,13 @@
 
 Agente de Microsoft 365 Copilot que te dice qué herramienta de Copilot usar para cada tarea: M365 Copilot Chat, un agente de Agent Builder, Copilot Cowork, Copilot Code, un agente de Copilot Studio o GitHub Copilot app. Le describes lo que quieres hacer, te hace como mucho cuatro preguntas y te devuelve la herramienta recomendada, el razonamiento de por qué es esa y no otra, el arranque listo para usar y la señal que te haría cambiar de herramienta más adelante.
 
-![versión](https://img.shields.io/badge/versi%C3%B3n-1.0-5552B4)
+![versión](https://img.shields.io/badge/versi%C3%B3n-1.0.2-5552B4)
 ![tipo](https://img.shields.io/badge/tipo-agente%20declarativo-FFC000)
 ![plataforma](https://img.shields.io/badge/plataforma-Microsoft%20365%20Copilot-BD47BD)
 ![herramientas](https://img.shields.io/badge/herramientas-6-3895FF)
 ![CoE Toolkit](https://img.shields.io/badge/CoE-Toolkit-27B8C6)
 
-**Versión pública: 1.0**
+**Versión pública: 1.0.2**
 
 ---
 
@@ -84,7 +84,7 @@ Copilot-Advisor/
 ├── color.png                   Icono en color, 192 × 192 píxeles
 ├── outline.png                 Icono de contorno, 32 × 32 píxeles
 ├── files/
-│   └── Guia-Copilot-Advisor.docx   Documento de conocimiento
+│   └── Guia-Copilot-Advisor 1.docx   Documento de conocimiento
 └── README.md
 ```
 
@@ -148,7 +148,7 @@ Para tener tu propia copia editable, sin permisos de administrador.
 
 | Qué quieres cambiar | Dónde |
 |---|---|
-| Reglas de cada herramienta, señales de cambio, pipelines ICM, gobierno | `files/Guia-Copilot-Advisor.docx` |
+| Reglas de cada herramienta, señales de cambio, pipelines ICM, gobierno | `files/Guia-Copilot-Advisor 1.docx` |
 | Proceso, formato de respuesta, baja confianza, vigencia | Instrucciones en `declarativeAgent_0.json` (máximo 8.000 caracteres) |
 | Prompts de inicio | `conversation_starters` en `declarativeAgent_0.json` |
 | Plazo de vigencia (3 meses) | Sección "Vigencia" de las instrucciones |
